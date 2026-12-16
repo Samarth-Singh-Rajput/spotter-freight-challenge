@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# CatBoost training logs
+catboost_info/
+
+# Generated plots and outputs
+eda_plots/
+scorer_results/
+
+# Trained model artifacts
+catboost_model.cbm
+catboost_log_model.cbm
+
+# Assessment data - do not publish raw data
+data/
+
+# Local environment files
+.env
+.env.*
+validation_predictions.csv
